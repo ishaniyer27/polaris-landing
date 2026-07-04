@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Polaris | College coach in your pocket</title>
+    <meta
+      name="description"
+      content="Polaris gives high school students the three college prep tasks that matter today. Join the first 50 student waitlist."
+    />
+    <meta property="og:title" content="Polaris | College coach in your pocket" />
+    <meta
+      property="og:description"
+      content="A mobile college prep coach that finds opportunities, tracks deadlines, and gives students three things to do today."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="config.js" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main class="hero">
+      <nav class="nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Polaris home">
+          <span class="brand-star">✦</span>
+          <span>polaris</span>
+        </a>
+        <a class="nav-link" href="#waitlist">Join waitlist</a>
+      </nav>
+
+      <section class="hero-copy" id="top">
+        <p class="eyebrow">Built for grades 10 to 12</p>
+        <h1>Polaris</h1>
+        <p class="lead">
+          Your college coach, in your pocket. Polaris finds your opportunities,
+          tracks every deadline, drafts outreach, and gives you three things to
+          do today.
+        </p>
+
+        <form class="waitlist-form" id="waitlist" novalidate>
+          <label class="sr-only" for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" placeholder="you@school.edu" required />
+
+          <label class="sr-only" for="role">Role</label>
+          <select id="role" name="role" aria-label="I am a">
+            <option value="student">Student</option>
+            <option value="parent">Parent</option>
+            <option value="counselor">Counselor</option>
+          </select>
+
+          <button type="submit">Join first 50</button>
+        </form>
+        <p class="form-note" id="form-note">Testing demand now. No spam, just early access.</p>
+
+        <div class="proof-row" aria-label="Validation goal">
+          <span class="proof-number">50</span>
+          <span class="proof-copy">interested students is the first milestone before building the full app.</span>
+        </div>
+      </section>
+
+      <section class="phone-board" aria-label="Polaris app preview">
+        <article class="phone">
+          <div class="island"></div>
+          <p class="phone-eyebrow">Tuesday / Grade 11</p>
+          <h2>Today</h2>
+          <div class="coach">
+            <p>✦ AI coach</p>
+            <strong>Three tasks. Forty minutes. Move.</strong>
+          </div>
+          <div class="task"><span class="icon green">↗</span><b>Email Prof. Lin</b></div>
+          <div class="task"><span class="icon rose">⚑</span><b>RSI essay</b></div>
+          <div class="task"><span class="icon gold">□</span><b>AP Bio practice</b></div>
+        </article>
+
+        <article class="phone phone-secondary">
+          <div class="island"></div>
+          <p class="phone-eyebrow">Matched to your profile</p>
+          <h2>For you</h2>
+          <div class="chips"><span>All</span><em>Research</em><em>Summer</em></div>
+          <div class="opportunity">
+            <small>Research lab</small>
+            <b>Prof. Lin / Zebrafish Lab</b>
+            <p>UMich</p>
+            <div class="meter"><i style="width: 94%"></i></div>
+          </div>
+          <div class="opportunity">
+            <small class="gold-pill">Summer program</small>
+            <b>RSI / MIT</b>
+            <p>Due Jan 11</p>
+            <div class="meter"><i style="width: 88%"></i></div>
+          </div>
+        </article>
+
+        <article class="phone phone-tertiary">
+          <div class="island"></div>
+          <p class="phone-eyebrow">AI digest / Gmail</p>
+          <h2>Inbox</h2>
+          <div class="digest"><span>✦</span><b>9 new.</b> 2 need a reply.</div>
+          <p class="section-label">Needs you / 2</p>
+          <div class="mail"><span>SL</span><b>Prof. Lin</b><p>Re: Visiting student inquiry</p></div>
+          <div class="mail"><span class="purple">CA</span><b>Common App</b><p>Brown rec letter status</p></div>
+        </article>
+      </section>
+    </main>
+
+    <section class="below">
+      <div>
+        <p class="eyebrow">What we are validating</p>
+        <h2>Will students trust a daily college plan?</h2>
+      </div>
+      <div class="pillars">
+        <article>
+          <span>01</span>
+          <h3>Three tasks today</h3>
+          <p>No dashboard overload. Polaris tells the student what matters next.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Matched opportunities</h3>
+          <p>Research labs, summer programs, contests, and scholarships tied to the student's profile.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Deadline radar</h3>
+          <p>Applications, essays, recommendations, and follow-ups stay visible before they become stressful.</p>
+        </article>
+      </div>
+    </section>
+  </body>
+</html>
