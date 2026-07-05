@@ -6,10 +6,10 @@ Goal: see whether 50 students, parents, or counselors will join the waitlist.
 
 ## Local Preview
 
-Serve the folder locally:
+Serve the folder locally with Cloudflare Pages Functions:
 
 ```bash
-python3 -m http.server 4173
+npx wrangler pages dev . --port 4173
 ```
 
 ## Supabase Waitlist Setup
@@ -17,11 +17,13 @@ python3 -m http.server 4173
 1. Create a Supabase project.
 2. Open the SQL editor.
 3. Run `supabase/schema.sql`.
-4. Copy `config.example.js` to `config.js`.
-5. Add your Supabase project URL and public anon key.
+4. In Cloudflare Pages, add these production environment variables:
+   `SUPABASE_URL` and `SUPABASE_ANON_KEY`.
+5. Redeploy the Cloudflare Pages project.
 
 The anon key is safe to use in a public landing page when Row Level Security is enabled.
 This schema only allows anonymous inserts into `waitlist`; reading the list requires an authenticated Supabase user.
+The landing page submits to `/api/waitlist`, and that Cloudflare function writes to Supabase.
 
 ## Deploy
 

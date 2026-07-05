@@ -11,11 +11,15 @@ create table if not exists public.waitlist (
 
 alter table public.waitlist enable row level security;
 
+drop policy if exists "anyone can join waitlist" on public.waitlist;
+
 create policy "anyone can join waitlist"
   on public.waitlist
   for insert
   to anon
   with check (email is not null);
+
+drop policy if exists "authenticated users can read waitlist" on public.waitlist;
 
 create policy "authenticated users can read waitlist"
   on public.waitlist

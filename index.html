@@ -1473,7 +1473,6 @@
   </div>
 </footer>
 
-<script src="config.js"></script>
 <script>
   function showWaitlistSuccess(form, email) {
     form.classList.add('success');
@@ -1481,36 +1480,23 @@
   }
 
   async function saveWaitlistEmail(email) {
-    const config = window.POLARIS_CONFIG || {};
     const normalizedEmail = email.trim().toLowerCase();
     const source = new URLSearchParams(window.location.search).get('utm_source') || 'landing';
-    const payload = {
-      email: normalizedEmail,
-      role: 'student',
-      source,
-      user_agent: navigator.userAgent
-    };
-
-    if (!config.supabaseUrl || !config.supabaseAnonKey) {
-      const stored = JSON.parse(localStorage.getItem('polaris_waitlist') || '[]');
-      stored.push({ ...payload, created_at: new Date().toISOString() });
-      localStorage.setItem('polaris_waitlist', JSON.stringify(stored));
-      return;
-    }
-
-    const response = await fetch(config.supabaseUrl + '/rest/v1/waitlist', {
+    const response = await fetch('/api/waitlist', {
       method: 'POST',
       headers: {
-        'Content-Type': 'application/json',
-        apikey: config.supabaseAnonKey,
-        Authorization: 'Bearer ' + config.supabaseAnonKey,
-        Prefer: 'return=minimal'
+        'Content-Type': 'application/json'
       },
-      body: JSON.stringify(payload)
+      body: JSON.stringify({
+        email: normalizedEmail,
+        role: 'student',
+        source
+      })
     });
 
-    if (!response.ok && response.status !== 409) {
-      throw new Error(await response.text());
+    if (!response.ok) {
+      const body = await response.json().catch(() => ({}));
+      throw new Error(body.error || 'Could not join the waitlist yet.');
     }
   }
 
@@ -1529,12 +1515,12 @@
 
     saveWaitlistEmail(email)
       .then(() => showWaitlistSuccess(form, email))
-      .catch(() => {
+      .catch((error) => {
         if (button) {
           button.disabled = false;
           button.textContent = originalLabel;
         }
-        alert('Could not save that email yet. Please try again.');
+        alert(error.message || 'Could not save that email yet. Please try again.');
       });
 
     return false;
