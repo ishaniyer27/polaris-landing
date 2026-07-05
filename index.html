@@ -50,8 +50,8 @@
       <a href="#faq">FAQ</a>
     </div>
     <div class="nav-cta">
-      <a class="sign-in" href="#">Sign in</a>
-      <button class="btn" onclick="document.querySelector('.capture input').focus()">Join waitlist</button>
+      <a class="sign-in" href="#join" aria-label="Sign in is coming soon; join the waitlist for early access">Sign in</a>
+      <a class="btn" href="#join" onclick="return focusWaitlist(event)">Join waitlist</a>
     </div>
   </div>
 </nav>
@@ -513,7 +513,7 @@
 </section>
 
 <!-- ────────────── FEATURE 02 · Opportunities ────────────── -->
-<section style="background: #fff;">
+<section id="opportunities" style="background: #fff;">
   <div class="feature">
     <div class="feature-grid flip">
       <div class="copy">
@@ -556,7 +556,7 @@
                     </div>
                     <div class="pm-meter" style="height: 3px;"><div style="width: 94%; background: var(--mb-mint-500);"></div></div>
                   </div>
-                  <button style="padding: 6px 11px; border-radius: 8px; background: var(--mb-blue-600); color: #fff; border: 0; font-size: 10px; font-weight: 600;">Outreach</button>
+                  <a href="#join" onclick="return focusWaitlist(event)" style="padding: 6px 11px; border-radius: 8px; background: var(--mb-blue-600); color: #fff; border: 0; font-size: 10px; font-weight: 600; display: inline-flex; align-items: center;">Outreach</a>
                 </div>
               </div>
 
@@ -575,7 +575,7 @@
                     </div>
                     <div class="pm-meter" style="height: 3px;"><div style="width: 88%; background: var(--mb-mint-500);"></div></div>
                   </div>
-                  <button style="padding: 6px 11px; border-radius: 8px; background: var(--mb-blue-600); color: #fff; border: 0; font-size: 10px; font-weight: 600;">Apply</button>
+                  <a href="#join" onclick="return focusWaitlist(event)" style="padding: 6px 11px; border-radius: 8px; background: var(--mb-blue-600); color: #fff; border: 0; font-size: 10px; font-weight: 600; display: inline-flex; align-items: center;">Apply</a>
                 </div>
               </div>
 
@@ -596,7 +596,7 @@
 </section>
 
 <!-- ────────────── FEATURE 03 · College tracker ────────────── -->
-<section style="background: var(--mb-slate-50);">
+<section id="colleges" style="background: var(--mb-slate-50);">
   <div class="feature">
     <div class="feature-grid">
       <div class="copy">
@@ -765,7 +765,7 @@
 </section>
 
 <!-- ────────────── FEATURE 05 · Inbox AI ────────────── -->
-<section style="background: var(--mb-slate-50);">
+<section id="inbox" style="background: var(--mb-slate-50);">
   <div class="feature">
     <div class="feature-grid">
       <div class="copy">
@@ -814,7 +814,7 @@
                 </div>
                 <div style="display: flex; gap: 6px; margin-top: 10px;">
                   <span class="pm-pill" style="background: var(--mb-danger-bg); color: var(--mb-danger-fg);">Reply with abstract</span>
-                  <button style="margin-left: auto; padding: 4px 10px; border-radius: 7px; background: var(--mb-blue-600); color: #fff; border: 0; font-size: 9.5px; font-weight: 600;">Open</button>
+                  <a href="#join" onclick="return focusWaitlist(event)" style="margin-left: auto; padding: 4px 10px; border-radius: 7px; background: var(--mb-blue-600); color: #fff; border: 0; font-size: 9.5px; font-weight: 600; display: inline-flex; align-items: center;">Open</a>
                 </div>
               </div>
 
@@ -1339,7 +1339,7 @@
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--mb-mint-500)" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg> 1 college tracker</li>
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--mb-mint-500)" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg> Basic AI coach</li>
       </ul>
-      <button class="pc-btn">Start free</button>
+      <a class="pc-btn" href="#join" onclick="return focusWaitlist(event)">Start free</a>
     </div>
     <div class="price-card popular">
       <span class="badge">Most picked</span>
@@ -1351,7 +1351,7 @@
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--mb-mint-400)" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg> Inbox AI · daily digest</li>
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--mb-mint-400)" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg> Counselor weekly review</li>
       </ul>
-      <button class="pc-btn">Start 14-day trial</button>
+      <a class="pc-btn" href="#join" onclick="return focusWaitlist(event)">Start 14-day trial</a>
     </div>
     <div class="price-card">
       <h4>Family</h4>
@@ -1362,7 +1362,7 @@
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--mb-mint-500)" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg> Up to 3 students</li>
         <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--mb-mint-500)" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg> Priority counselor</li>
       </ul>
-      <button class="pc-btn">Start 14-day trial</button>
+      <a class="pc-btn" href="#join" onclick="return focusWaitlist(event)">Start 14-day trial</a>
     </div>
   </div>
 </section>
@@ -1374,35 +1374,35 @@
     <h2>The questions you'd ask first.</h2>
   </div>
   <div class="faq-list">
-    <details class="faq-item">
+    <details id="activity-hours" class="faq-item">
       <summary>How do you handle activity hours? Can you verify them?</summary>
       <div class="answer">Honestly — no, we don't verify them, and we won't pretend to. Polaris pulls activity entries from your voice intro + emails + your own input, then tracks hours-per-week as you log them. Common App expects student-reported activity logs, and so do we. The value is that by the time you sit down to fill out the Common App, your log is mostly already there — not that we've spied on your time.</div>
     </details>
-    <details class="faq-item">
+    <details id="security" class="faq-item">
       <summary>Is Polaris actually reading my email?</summary>
       <div class="answer">Only what you let it. When you connect Gmail or Outlook, we scope access to college, professor, and program emails. Promos, group chats, and personal threads are filtered before they reach our servers. You can revoke access in two taps from Settings.</div>
     </details>
-    <details class="faq-item">
+    <details id="privacy" class="faq-item">
       <summary>Do you train your AI on my data?</summary>
       <div class="answer">No. Your emails, essays, activities, and chats with the coach are used only to personalize your plan. We have a one-page privacy promise you can read in plain English.</div>
     </details>
-    <details class="faq-item">
+    <details id="fit" class="faq-item">
       <summary>What if I'm not applying to elite schools?</summary>
       <div class="answer">Polaris works exactly the same. Your match scores reflect <i>your</i> schools — state flagships, regional privates, community college transfers. The product is "get into a college that fits you," not "stalk Ivies."</div>
     </details>
-    <details class="faq-item">
+    <details id="ai-policy" class="faq-item">
       <summary>Will college admissions count this as "AI"?</summary>
       <div class="answer">Polaris drafts outreach emails and tracks your work — it doesn't write your essays. Cold-emailing professors is a normal student practice, with or without AI. We're a planner, not an essay mill. Final words on the page are yours.</div>
     </details>
-    <details class="faq-item">
+    <details id="grades" class="faq-item">
       <summary>What grades is this for?</summary>
       <div class="answer">Built for grades 10 through 12. The plan adapts — a 10th grader sees "stack two strong activities," an 11th grader sees "apply to RSI by January," a 12th grader sees "Brown supplement due in 6 days."</div>
     </details>
-    <details class="faq-item">
+    <details id="counselor" class="faq-item">
       <summary>Can my counselor see what I'm doing?</summary>
       <div class="answer">Only if you invite them. The Family plan adds a counselor-light view (similar to the parent view) — progress, deadlines, blockers. They cannot read your emails, essays, or AI coaching.</div>
     </details>
-    <details class="faq-item">
+    <details id="launch" class="faq-item">
       <summary>When does it launch?</summary>
       <div class="answer">iOS first, January 2026. Android two months later. Join the waitlist and you'll get an invite within the first 48 hours of launch, with the first month of Plus free.</div>
     </details>
@@ -1410,7 +1410,7 @@
 </section>
 
 <!-- ────────────── FINAL CTA ────────────── -->
-<section>
+<section id="join">
   <div class="final-cta">
     <h2>Apply to college<br>with <em>both hands.</em></h2>
     <p>1,247 students already on the list. Join in 10 seconds and lock in a free month of Plus at launch.</p>
@@ -1454,17 +1454,17 @@
     </div>
     <div class="foot-col">
       <div class="h">Company</div>
-      <a href="#">About</a>
-      <a href="#">Blog</a>
-      <a href="#">Careers</a>
-      <a href="#">Press kit</a>
+      <a href="#how">About</a>
+      <a href="#tour">Blog</a>
+      <a href="#join" onclick="return focusWaitlist(event)">Careers</a>
+      <a href="#join" onclick="return focusWaitlist(event)">Press kit</a>
     </div>
     <div class="foot-col">
       <div class="h">Resources</div>
-      <a href="#">Privacy promise</a>
-      <a href="#">Security</a>
-      <a href="#">Terms</a>
-      <a href="#">Help center</a>
+      <a href="#privacy">Privacy promise</a>
+      <a href="#security">Security</a>
+      <a href="#pricing">Terms</a>
+      <a href="#faq">Help center</a>
     </div>
   </div>
   <div class="foot-bottom">
@@ -1474,6 +1474,33 @@
 </footer>
 
 <script>
+  function focusWaitlist(e) {
+    if (e) e.preventDefault();
+    const join = document.querySelector('#join');
+    const input = document.querySelector('#join .capture input');
+
+    if (!join || !input) {
+      window.location.hash = 'join';
+      return false;
+    }
+
+    join.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    window.history.replaceState(null, '', '#join');
+    window.setTimeout(() => input.focus(), 450);
+    return false;
+  }
+
+  function openTargetedDetails() {
+    const id = window.location.hash.slice(1);
+    if (!id) return;
+
+    const target = document.getElementById(id);
+    if (target && target.tagName.toLowerCase() === 'details') {
+      target.open = true;
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+  }
+
   function showWaitlistSuccess(form, email) {
     form.classList.add('success');
     form.innerHTML = '<div class="succ"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg>You\'re in. Check ' + email.split('@')[0] + '@… for a confirm link.</div>';
@@ -1525,6 +1552,9 @@
 
     return false;
   }
+
+  window.addEventListener('hashchange', openTargetedDetails);
+  openTargetedDetails();
 </script>
 
 </body>
