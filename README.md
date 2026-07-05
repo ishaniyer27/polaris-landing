@@ -1,15 +1,15 @@
 # Polaris Landing Page
 
-A static waitlist page for validating Polaris before building the full mobile app.
+A static waitlist page for validating Polaris before building the full mobile app. The page uses the original Polaris landing design from the student app prototype.
 
 Goal: see whether 50 students, parents, or counselors will join the waitlist.
 
 ## Local Preview
 
-Open `index.html` in a browser, or serve the folder:
+Serve the folder locally:
 
 ```bash
-npx serve .
+python3 -m http.server 4173
 ```
 
 ## Supabase Waitlist Setup
@@ -25,11 +25,10 @@ This schema only allows anonymous inserts into `waitlist`; reading the list requ
 
 ## Deploy
 
-This page can be hosted on GitHub Pages, Netlify, or Vercel as plain static files.
+This page is deployed on Cloudflare Pages as `polaris-landing`.
 
-For GitHub Pages:
+To redeploy manually:
 
-1. Push this repository to GitHub.
-2. Go to Settings > Pages.
-3. Set the source to the `main` branch and root folder.
-4. Visit the generated Pages URL.
+```bash
+npx wrangler pages deploy . --project-name=polaris-landing --branch=main
+```

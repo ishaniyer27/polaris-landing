@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  
+  
+  
+  <g fill="#0F5BFF">
+    <path d="M112 150 Q58 256 112 362 L146 362 Q104 256 146 150 Z"></path>
+    <path d="M400 150 Q454 256 400 362 L366 362 Q408 256 366 150 Z"></path>
+  </g>
+  
+  <g fill="#0F5BFF">
+    <rect x="160" y="210" width="32" height="130" rx="4"></rect>
+    <rect x="192" y="210" width="34" height="32" rx="4"></rect>
+    <rect x="218" y="210" width="32" height="130" rx="4"></rect>
+    <rect x="250" y="210" width="34" height="32" rx="4"></rect>
+    <rect x="276" y="210" width="32" height="130" rx="4"></rect>
+  </g>
+  
+  <g fill="#0F5BFF">
+    <rect x="316" y="170" width="32" height="170" rx="4"></rect>
+    <path d="M348 170 H376 Q396 170 396 200 Q396 230 376 230 H348 Z"></path>
+    <path d="M348 240 H380 Q400 240 400 278 Q400 340 380 340 H348 Z"></path>
+  </g>
+  
+  <g fill="#3AE58A" font-family="Inter, Arial, sans-serif" font-weight="700">
+    <text x="430" y="175" font-size="58">ai</text>
+  </g>
+</svg>
