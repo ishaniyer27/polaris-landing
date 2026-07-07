@@ -1501,9 +1501,9 @@
     }
   }
 
-  function showWaitlistSuccess(form, email) {
+  function showWaitlistSuccess(form) {
     form.classList.add('success');
-    form.innerHTML = '<div class="succ"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg>You\'re in. Check ' + email.split('@')[0] + '@… for a confirm link.</div>';
+    form.innerHTML = '<div class="succ"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12 L10 17 L20 6"/></svg>You\'re on the waitlist. No confirmation needed.</div>';
   }
 
   async function saveWaitlistEmail(email) {
@@ -1541,7 +1541,7 @@
     }
 
     saveWaitlistEmail(email)
-      .then(() => showWaitlistSuccess(form, email))
+      .then(() => showWaitlistSuccess(form))
       .catch((error) => {
         if (button) {
           button.disabled = false;
