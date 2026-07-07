@@ -354,7 +354,8 @@ section { padding: 92px 24px; }
 .final-cta h2 em { font-style: normal; color: var(--mb-mint-400); }
 .final-cta p { font-size: 17px; color: rgba(255,255,255,0.75); margin: 18px auto 0; max-width: 540px; line-height: 1.55; }
 .final-cta .capture { margin: 32px auto 0; }
-.final-cta .proof { justify-content: center; color: rgba(255,255,255,0.65); }
+.final-cta .proof { justify-content: center; }
+.final-cta .proof-text { color: rgba(255,255,255,0.9); }
 .final-cta .proof-text b { color: #fff; }
 
 /* Footer */
